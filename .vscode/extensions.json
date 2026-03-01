@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "redhat.vscode-yaml",
+    "charliermarsh.ruff",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-toolsai.jupyter",
+    "james-yu.latex-workshop",
+    "oderwat.indent-rainbow",
+    "ionutvmi.path-autocomplete",
+    "mechatroner.rainbow-csv",
+    "anthropic.claude-code",
+    "esbenp.prettier-vscode"
+  ],
+  "unwantedRecommendations": []
+}

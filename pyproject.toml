@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+# Default line length is 88
+line-length = 150
+indent-width = 2
+
+[tool.ruff.lint]
+select = ["E501", "I"]
