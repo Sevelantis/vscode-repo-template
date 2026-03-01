@@ -8,8 +8,6 @@ assignees: ""
 
 # Bug Report
 
-**Amazing GitHub Template version:**
-
 <!-- Please specify commit or tag version. -->
 
 **Current behavior:**
