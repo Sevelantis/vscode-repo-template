@@ -1,0 +1,12 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: 🚨 Report a Security Vulnerability
+    url: https://github.com/mag-bros/voice-control/security/policy
+    about: Please do not report security vulnerabilities in public issues. Click here to report privately.
+  - name: 📚 Read the Documentation
+    url: https://github.com/mag-bros/voice-control/tree/master#readme
+    about: 90% of setup issues are solved by reading the Quickstart guide.
+  - name: 💬 GitHub Discussions
+    url: https://github.com/mag-bros/voice-control/discussions
+    about: Need help or have a general question? Please ask here instead of opening an issue.
