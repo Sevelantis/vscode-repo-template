@@ -219,3 +219,4 @@ dist/
 *.zip
 log.txt
 all_src_files.txt
+tests/reports/
