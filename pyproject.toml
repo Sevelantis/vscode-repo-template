@@ -36,8 +36,8 @@ reportUndefinedVariable = false
 typeCheckingMode = "standard"
 
 [tool.ruff]
-src = ["src", "backend", "tests"]
-line-length = 150                 # default 88
+src = ["src", "tests"]
+line-length = 150      # default 88
 indent-width = 4
 
 [tool.ruff.lint]
