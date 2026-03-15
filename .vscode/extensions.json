@@ -1,16 +1,25 @@
 {
   "recommendations": [
-    "redhat.vscode-yaml",
+    "angular.ng-template",
+    "anthropic.claude-code",
+    "bierner.github-markdown-preview",
     "charliermarsh.ruff",
+    "eamodio.gitlens",
+    "esbenp.prettier-vscode",
+    "tamasfe.even-better-toml",
+    "ionutvmi.path-autocomplete",
+    "james-yu.latex-workshop",
+    "mechatroner.rainbow-csv",
+    "ms-python.debugpy",
     "ms-python.python",
     "ms-python.vscode-pylance",
     "ms-toolsai.jupyter",
-    "james-yu.latex-workshop",
+    "ms-vscode.test-adapter-converter",
+    "ms-vscode.vscode-typescript-next",
+    "mutantdino.resourcemonitor",
     "oderwat.indent-rainbow",
-    "ionutvmi.path-autocomplete",
-    "mechatroner.rainbow-csv",
-    "anthropic.claude-code",
-    "esbenp.prettier-vscode"
+    "postman.postman-for-vscode",
+    "redhat.vscode-yaml"
   ],
   "unwantedRecommendations": []
 }
