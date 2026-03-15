@@ -17,6 +17,9 @@ requires-python = ">=3.12"
 [project.scripts]
 # package_name = "package_name.cli:cli"
 
+[tool.setuptools]
+package-dir = { "package_name" = "src" }
+
 [tool.setuptools_scm]
 version_scheme = "python-simplified-semver"
 local_scheme = "scm_version:get_dynamic_version"
