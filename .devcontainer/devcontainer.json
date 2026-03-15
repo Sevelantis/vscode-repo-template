@@ -14,17 +14,10 @@
   "hostRequirements": {
     "memory": "6gb"
   },
-  "forwardPorts": [
-    4200,
-    8000
-  ],
+  "forwardPorts": [4200],
   "portsAttributes": {
     "4200": {
       "label": "Angular Frontend",
-      "onAutoForward": "silent"
-    },
-    "8000": {
-      "label": "FastAPI Backend",
       "onAutoForward": "silent"
     }
   },
