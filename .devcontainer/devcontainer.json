@@ -176,6 +176,7 @@
         "charliermarsh.ruff",
         "eamodio.gitlens",
         "esbenp.prettier-vscode",
+        "tamasfe.even-better-toml",
         "ionutvmi.path-autocomplete",
         "james-yu.latex-workshop",
         "mechatroner.rainbow-csv",
