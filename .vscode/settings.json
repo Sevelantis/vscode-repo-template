@@ -1,4 +1,10 @@
 {
+  "github.copilot.enable": {
+    "*": false,
+    "dotenv": false,
+    "properties": false,
+    "plaintext": false
+  },
   "claudeCode.preferredLocation": "sidebar",
   "python.terminal.useEnvFile": true,
   "chat.useClaudeHooks": true,
