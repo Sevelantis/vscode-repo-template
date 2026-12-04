@@ -8,24 +8,6 @@
             "command": "python ./.claude/hooks/lint.py"
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "afplay .claude/sounds/Glass.aiff"
-          }
-        ]
-      }
-    ],
-    "PermissionRequest": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "afplay .claude/sounds/Basso.aiff"
-          }
-        ]
       }
     ]
   },

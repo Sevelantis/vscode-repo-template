@@ -32,7 +32,7 @@
   "python.testing.unittestEnabled": false,
   "[python]": {
     "editor.formatOnSave": true,
-    "editor.tabSize": 4,
+    "editor.tabSize": 2,
     "editor.formatOnType": true,
     "editor.defaultFormatter": "charliermarsh.ruff",
     "editor.codeActionsOnSave": {
@@ -61,7 +61,7 @@
   },
   "[toml]": {
     "editor.formatOnSave": true,
-    "editor.tabSize": 4,
+    "editor.tabSize": 2,
     "editor.insertSpaces": true
   },
   "[markdown]": {
@@ -98,7 +98,6 @@
   "git.openRepositoryInParentFolders": "never",
   "git.defaultBranchName": "master",
   "latex-workshop.view.pdf.viewer": "tab",
-  "gitlens.graph.layout": "editor",
   "explorer.confirmDelete": false,
   "explorer.confirmDragAndDrop": false,
   "terminal.integrated.enableMultiLinePasteWarning": "never",

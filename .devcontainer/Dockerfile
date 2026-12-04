@@ -1,4 +1,4 @@
-FROM docker.io/library/python:3.12-slim-bookworm
+FROM docker.io/library/python:3.12.16-slim-bookworm
 
 ARG USERNAME=vscode_server
 ARG USER_UID=6666

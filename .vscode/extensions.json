@@ -1,6 +1,5 @@
 {
   "recommendations": [
-    "angular.ng-template",
     "anthropic.claude-code",
     "bierner.github-markdown-preview",
     "charliermarsh.ruff",
@@ -18,7 +17,6 @@
     "ms-vscode.vscode-typescript-next",
     "mutantdino.resourcemonitor",
     "oderwat.indent-rainbow",
-    "postman.postman-for-vscode",
     "redhat.vscode-yaml"
   ],
   "unwantedRecommendations": []

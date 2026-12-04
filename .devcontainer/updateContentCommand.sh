@@ -6,26 +6,32 @@ echo "[updateContentCommand]:: Starting Background Dependency Installation..."
 # ------------------------------------------------------
 # 1. ENVIRONMENT INFRASTRUCTURE SETUP
 # ------------------------------------------------------
-if [ ! -d ".venv" ]; then
-	echo "[updateContentCommand]:: Creating fresh Linux-native virtual environment..."
-	uv venv --clear --seed .venv
-else
-	echo "[updateContentCommand]:: Virtual environment exists."
-fi
+command -v uv >/dev/null || {
+	log "FATAL: uv not on PATH"
+	exit 1
+}
+[ -d .venv ] || {
+	log "Creating .venv..."
+	uv venv .venv
+}
 
-# ------------------------------------------------------
-# 2. APPLICATION DEPENDENCY INSTALLATION
-# ------------------------------------------------------
-# Node.js Dependencies
-if [ -f "package.json" ]; then
-	if [ ! -d "node_modules" ]; then
-		echo "[updateContentCommand]:: Installing Main App Node modules..."
-		npm install
+REQ_FILES=()
+for f in "${PLATFORM_DIR}"/requirements*.txt "${PROJECT_DIR}"/requirements*.txt; do
+	[ -f "$f" ] && REQ_FILES+=("$f")
+done
+if [ "${#REQ_FILES[@]}" -gt 0 ]; then
+	REQ_SHA=$(cat "${REQ_FILES[@]}" | sha256sum | awk '{print $1}')
+	# Checksum lives in .venv (bind-mounted → persists with the artifact across rebuilds).
+	if [ "$(cat .venv/.req-sha 2>/dev/null)" != "${REQ_SHA}" ]; then
+		log "Python deps changed — rebuilding .venv to target state (${#REQ_FILES[@]} requirements file(s))..."
+		uv venv --clear .venv
+		args=()
+		for f in "${REQ_FILES[@]}"; do args+=(-r "$f"); done
+		uv pip install "${args[@]}"
+		echo "${REQ_SHA}" >.venv/.req-sha
 	else
-		echo "[updateContentCommand]:: node_modules exists. Skipping npm install."
+		log "Python deps unchanged — skipping."
 	fi
-else
-	echo "[updateContentCommand]:: No package.json found. Skipping npm install."
 fi
 
 # Python Dependencies
