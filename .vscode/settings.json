@@ -1,5 +1,4 @@
 {
-  // --- GitHub Copilot: no inline suggestions anywhere in this workspace ---
   "github.copilot.enable": {
     "*": false,
     "dotenv": false,
